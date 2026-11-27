@@ -1,0 +1,2 @@
+# Place custom trained weights (e.g. skin_yolo.pt) into this directory.
+# The backend will automatically detect and load them.

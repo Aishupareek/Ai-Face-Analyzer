@@ -1,0 +1,100 @@
+# ==============================================================================
+# Python Virtual Environments
+# ==============================================================================
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# ==============================================================================
+# Node & Frontend Build Artifacts
+# ==============================================================================
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+build/
+frontend/build/
+.tmp/
+frontend/.tmp/
+*.tsbuildinfo
+.eslintcache
+
+# ==============================================================================
+# Python Caches & Build Files
+# ==============================================================================
+__pycache__/
+*/__pycache__/
+*/*/__pycache__/
+*/*/*/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.eggs/
+
+# ==============================================================================
+# Environment Variables & Secrets (Keep .env.example tracked)
+# ==============================================================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ==============================================================================
+# Scratch, Diagnostics, Backups & Temporary Experiments
+# ==============================================================================
+scratch/
+runs/
+backup_phase6_controlled/
+backup_phase8_eyebrow_exclusion/
+ml/dataset/
+ml/diagnostics/
+ml/experiments/
+ml/runs/
+*.log
+*.bak
+*.swp
+*.tmp
+*~
+
+# ==============================================================================
+# Archives & Large Compressed Files
+# ==============================================================================
+*.zip
+*.tar.gz
+*.rar
+*.7z
+frontend.zip
+
+# ==============================================================================
+# OS & IDE Files
+# ==============================================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ==============================================================================
+# Machine Learning Model Weights
+# Exclude generic weight formats, base models, and backups;
+# Explicitly whitelist the two required production model files.
+# ==============================================================================
+*.pt
+*.pth
+*.onnx
+*.engine
+yolov8n.pt
+backend/app/models/skin_yolo_v1_6class_backup.pt
+
+# Whitelist production weights & gitkeep
+!backend/app/models/.gitkeep
+!backend/app/models/skin_yolo.pt
+!backend/app/models/face_shape_model.pt
